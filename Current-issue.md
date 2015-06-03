@@ -12,3 +12,10 @@ Design of Low Power Operational Transconductance Amplifier for Biomedical Applic
 Sarin Mythry, A.Gayathri, Saieemah Farheen, N.Jeenath, M.Sowmya and P.Sahith, Christu Jyothi Institute of Technology and science, India
 
 http://airccse.com/ijaceee/papers/3215ijaceee02.pdf
+
+
+Design of X Band Pyramidal Horn Antenna
+Pendurthy A Sunny Dayal, Viswanadha Institute of Technology and Management, India
+
+
+http://airccse.com/ijaceee/papers/3215ijaceee03.pdf
