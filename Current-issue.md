@@ -1,3 +1,4 @@
+May 2015, Volume 3, Number 1/2
 On Prognozisys of Manufacturing Double-Base Heterotransistor and Optimization of Technological Process 
 E.L. Pankratov and E.A. Bulaeva, Nizhny Novgorod State University, Russia
 
