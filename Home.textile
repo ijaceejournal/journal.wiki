@@ -1,4 +1,4 @@
-          The International Journal of Applied Control, Electrical and Electronics Engineering (IJACEEE)
+         The International Journal of Applied Control, Electrical and Electronics Engineering (IJACEEE)
                                               ISSN : 2394 - 0816
                                      http://airccse.com/ijaceee/index.html
 
@@ -7,14 +7,13 @@
 The International Journal of Applied Control, Electrical and Electronics Engineering (IJACEEE) is an open access peer-reviewed journal that publishes quality articles contributing new results in all areas ofApplied Control Systems, Electrical Engineering and Electronics Engineering. The International Journal of Applied Control, Electrical and Electronics Engineering (IJACEEE) is an abstracted and indexed international journal of high quality devoted to the publication of original research papers from Control Systems, Electrical Engineering, Power Systems, Automation, Electronics Engineering, Networks and Communication Systemsand their broad range of applications.
 
 Topics of interest include, but are not limited to, the following
-
  
 •	Adaptive control
 •	Advanced computing techniques
 •	Advanced control techniques
 •	Applications of control theory in industry
 •	Automation
-•	Biomedical engineering
+•	Biomedical engineering`**`
 •	Chaos theory and control
 •	Communication engineering
 •	Computers and information technology
