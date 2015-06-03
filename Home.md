@@ -1,6 +1,6 @@
-The International Journal of Applied Control, Electrical and Electronics Engineering (IJACEEE)
-ISSN : 2394 - 0816
-http://airccse.com/ijaceee/index.html
+          The International Journal of Applied Control, Electrical and Electronics Engineering (IJACEEE)
+                                              ISSN : 2394 - 0816
+                                     http://airccse.com/ijaceee/index.html
 
  Call for papers
 
@@ -37,8 +37,6 @@ Topics of interest include, but are not limited to, the following
 •	Industrial applications
 •	Industrial automation
 •	Industry, military, space applications
-
-
 •	Instrumentation and control components
 •	Intelligent systems
 •	Linear and nonlinear control systems
@@ -65,18 +63,18 @@ Topics of interest include, but are not limited to, the following
 •	Systems and automation
 •	Telecommunications
 •	Transducers
-•	Transformers
- 
+•	Transformers 
 
 Paper Submission
+
 Authors are invited to submit papers for this journal through E-mail: ijaceee@yahoo.com or ijace@airccse.com. Submissions must be original and should not have been published previously or be under consideration for publication while being evaluated for this Journal. 
 
 Important Dates
 
 •	Submission Deadline    :  June 05, 2015
-•	Notification                    :  July 05, 2015 
-•	Final Manuscript Due    :  July 15, 2015
-•	Publication Date            :  Determined by the Editor-in-Chief
+•	Notification           :  July 05, 2015 
+•	Final Manuscript Due   :  July 15, 2015
+•	Publication Date       :  Determined by the Editor-in-Chief
 
 For other details please visit http://airccse.com/ijaceee/index.html
 
