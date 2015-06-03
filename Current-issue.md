@@ -6,3 +6,9 @@ E.L. Pankratov and E.A. Bulaeva, Nizhny Novgorod State University, Russia
 
 
 http://airccse.com/ijaceee/papers/3215ijaceee01.pdf
+
+
+Design of Low Power Operational Transconductance Amplifier for Biomedical Applications  
+Sarin Mythry, A.Gayathri, Saieemah Farheen, N.Jeenath, M.Sowmya and P.Sahith, Christu Jyothi Institute of Technology and science, India
+
+http://airccse.com/ijaceee/papers/3215ijaceee02.pdf
