@@ -1,3 +1,10 @@
+August 2015, Volume 3, Number 3
+
+On Vertical Integration Framework Element of Transistor-Transistor Logic  
+E.L. Pankratov and E.A. Bulaeva, Nizhny Novgorod State University, Russia
+http://airccse.com/ijaceee/papers/3315ijaceee01.pdf
+
+
 May 2015, Volume 3, Number 1/2
 
 
