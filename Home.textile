@@ -65,9 +65,9 @@ Paper Submission
 <p style="text-align: justify;">Authors are invited to submit papers for this journal through E-mail: ijaceee@yahoo.com or ijace@airccse.com. Submissions must be original and should not have been published previously or be under consideration for publication while being evaluated for this Journal.</p>
 Important Dates
 
-Submission Deadline    : October 28, 2017
-Notification           : November 28, 2017
-Final Manuscript Due   :December 05, 2017
+Submission Deadline    : November 11, 2017
+Notification           : December 11, 2017
+Final Manuscript Due   : December 19, 2017
 Publication Date       : Determined by the Editor-in-Chief
 
 
