@@ -1,3 +1,21 @@
+February 2018, Volume 6, Number 1
+
+Alpha-Rooting Color Image Enhancement Method by Two-Side 2-D Quaternion Discrete Fourier Transform Followed by 
+Spatial Transformation
+
+Artyom M. Grigoryan1, Aparna John1 and Sos S. Agaian2, 1University of Texas at San Antonio, USA and 2City University 
+of New York / CSI, USA
+
+http://airccse.com/ijaceee/papers/6118ijaceee01.pdf
+
+A Ultra Low Power Router Design for Network on Chip
+
+Alaaudeen K.M and Vengatesh Kumar S, Mohammed Sathak Engineering College, India
+
+http://airccse.com/ijaceee/papers/6118ijaceee02.pdf
+
+
+
 
 November 2015, Volume 3, Number 4
 
