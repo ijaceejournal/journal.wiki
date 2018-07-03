@@ -1,8 +1,11 @@
 <p style="text-align: center;">The International Journal of Applied Control, Electrical and Electronics Engineering (IJACEEE)
 ISSN : 2394 - 0816
 <a title="http://airccse.com/ijaceee/index.html" href="http://airccse.com/ijaceee/index.html">http://airccse.com/ijaceee/index.html</a></p>
+
 Call for papers
+
 <p style="text-align: justify;">The International Journal of Applied Control, Electrical and Electronics Engineering (IJACEEE) is an open access peer-reviewed journal that publishes quality articles contributing new results in all areas ofApplied Control Systems, Electrical Engineering and Electronics Engineering. The International Journal of Applied Control, Electrical and Electronics Engineering (IJACEEE) is an abstracted and indexed international journal of high quality devoted to the publication of original research papers from Control Systems, Electrical Engineering, Power Systems, Automation, Electronics Engineering, Networks and Communication Systemsand their broad range of applications.</p>
+
 Topics of interest include, but are not limited to, the following
 
 • Adaptive control
@@ -62,13 +65,14 @@ Topics of interest include, but are not limited to, the following
 • Transformers
 
 Paper Submission
+
 <p style="text-align: justify;">Authors are invited to submit papers for this journal through E-mail: ijaceee@yahoo.com or ijace@airccse.com. Submissions must be original and should not have been published previously or be under consideration for publication while being evaluated for this Journal.</p>
+
 Important Dates
 
-Submission Deadline       : June 30, 2018
-Acceptance Notification   : July 30, 2018
-Final Manuscript Due      : August 08, 2018
-Publication Date     : Determined by the Editor-in-Chief
-
+Submission Deadline : July 14, 2018
+Notification                   : August 15, 2018
+Final Manuscript Due : August 23, 2018
+Publication Date           : Determined by the Editor-in-Chief
 
 For other details please visit "http://airccse.com/ijaceee/index.html":http://airccse.com/ijaceee/index.html
