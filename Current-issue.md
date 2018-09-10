@@ -1,3 +1,10 @@
+August 2018, Volume 6, Number 2/3
+
+Crowd Analysis with Fish Eye Camera
+Huseyin Oguzhan Tevetoglu and Nihan Kahraman, Yıldız Technical University, Turkey
+
+https://airccse.com/ijaceee/papers/6318ijaceee01.pdf
+
 February 2018, Volume 6, Number 1
 
 Alpha-Rooting Color Image Enhancement Method by Two-Side 2-D Quaternion Discrete Fourier Transform Followed by 
