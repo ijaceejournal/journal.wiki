@@ -70,9 +70,9 @@ Paper Submission
 
 Important Dates
 
-Submission Deadline    : November 02, 2019
-Notification           : December 02, 2019
-Final Manuscript Due   : December 10, 2019
+Submission Deadline    : November 09, 2019
+Notification           : December 09, 2019
+Final Manuscript Due   : December 17, 2019
 Publication Date       : Determined by the Editor-in-Chief
 
 For other details please visit "http://airccse.com/ijaceee/index.html":http://airccse.com/ijaceee/index.html
