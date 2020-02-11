@@ -70,9 +70,9 @@ Paper Submission
 
 Important Dates
 
-Submission Deadline    : February 08, 2020
-Notification           : March 08, 2020
-Final Manuscript Due   : March 16, 2020
+Submission Deadline    : February 15, 2020
+Notification           : March 15, 2020
+Final Manuscript Due   : March 23, 2020
 Publication Date       : Determined by the Editor-in-Chief
 
 For other details please visit "http://airccse.com/ijaceee/index.html":http://airccse.com/ijaceee/index.html
